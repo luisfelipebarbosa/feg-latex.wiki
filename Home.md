@@ -1,0 +1,3 @@
+Bem-vindo ao feg-latex wiki!
+
+Seria interessante elaborar um wiki sobre o template ...
